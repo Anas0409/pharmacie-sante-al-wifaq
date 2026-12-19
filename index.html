@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pharmacie Santé Al Wifaq · Témara</title>
-<meta name="description" content="Pharmacie Santé Al Wifaq à Témara (N° 1197, lot Wifak 1). Horaires, pharmacie de garde, adresse et téléphone : 05 37 64 55 54.">
+<meta name="description" content="Pharmacie Santé Al Wifaq à Témara (N° 1197, lot Wifak 1). Horaires, pharmacie de garde, adresse et téléphone : 05 37 64 55 54. صيدلية بحي الوفاق، تمارة.">
 <meta name="theme-color" content="#0a6b43">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pharmacie Santé Al Wifaq · Témara">
@@ -12,10 +12,12 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M11 1h8v10h10v8H19v10h-8V19H1v-8h10z' fill='%230a6b43'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Manrope:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Manrope:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f5f9f6;--surface:#ffffff;--ink:#0f2219;--muted:#51685d;--green:#0a6b43;--on-green:#ffffff;--tint:#e4f2ea;--line:#d8e5dd;--display:"Sora",system-ui,sans-serif;--body:"Manrope",system-ui,sans-serif;--ar:"IBM Plex Sans Arabic",Tahoma,sans-serif;color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1611;--surface:#12211a;--ink:#e7f2ec;--muted:#9fb8ab;--green:#43c389;--on-green:#06130d;--tint:#163226;--line:#24392e;color-scheme:dark}}
+html[lang="ar"]{--display:"IBM Plex Sans Arabic",Tahoma,sans-serif;--body:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+html[lang="ar"] .only-fr{display:none!important}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;font-size:16px}
@@ -24,19 +26,22 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line
 a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:8px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto}
+.top .wrap{display:flex;align-items:center;gap:18px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-inline-end:auto}
 .brand svg{width:30px;height:30px;flex:none}
 .brand span{font-family:var(--display);font-weight:700;font-size:1.05rem;line-height:1.1}
 .brand small{display:block;font-family:var(--body);font-weight:500;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .nav{display:flex;gap:22px}
 .nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
 .nav a:hover{color:var(--ink)}
+.lang{font:600 .95rem/1 var(--ar);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;white-space:nowrap}
+.lang:hover{background:var(--tint)}
+html[lang="ar"] .lang{font-family:"Manrope",system-ui,sans-serif}
 .call{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:var(--on-green);text-decoration:none;font-weight:700;padding:10px 16px;border-radius:10px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .call svg{width:16px;height:16px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (max-width:760px){.nav{display:none}}
-@media (max-width:420px){.call .num{display:none}}
+@media (max-width:440px){.call .num{display:none}.top .wrap{gap:10px}}
 .hero{padding:64px 0 72px}
 .hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin:0 0 18px}
@@ -51,28 +56,32 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .btn.primary{background:var(--green);color:var(--on-green)}
 .btn.ghost{color:var(--green)}
 .btn.ghost:hover{background:var(--tint)}
-.facts{display:flex;flex-wrap:wrap;gap:10px 28px;padding-top:24px;border-top:1px solid var(--line);margin:0;list-style:none;padding-left:0}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;padding-top:24px;border-top:1px solid var(--line);margin:0;list-style:none;padding-inline-start:0}
 .facts li{display:flex;align-items:center;gap:8px;font-size:.95rem;color:var(--muted)}
 .facts b{color:var(--ink)}
 .star{color:#e0a100}
 .open-dot{width:9px;height:9px;border-radius:50%;background:var(--green);flex:none}
 .open-dot.closed{background:var(--muted)}
 #open-now b{color:var(--green)}
+html[lang="ar"] .eyebrow,html[lang="ar"] .label,html[lang="ar"] .brand small,html[lang="ar"] .cal small{letter-spacing:0;text-transform:none}
+html[lang="ar"] .hero h1{letter-spacing:0;line-height:1.25}
+html[lang="ar"] .sec-head h2{letter-spacing:0;line-height:1.35}
 @media (max-width:860px){.hero{padding:40px 0 56px}.hero .wrap{grid-template-columns:1fr;gap:36px}}
 .sign{background:#07140e;color:#e8f6ee;border-radius:22px;padding:28px;position:relative;overflow:hidden;box-shadow:0 24px 60px -28px rgba(7,40,25,.55)}
 .sign-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
 .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(43,234,140,.12);color:#7ff5b9;border:1px solid rgba(43,234,140,.35);padding:6px 12px;border-radius:999px;font-size:.82rem;font-weight:700}
-.dot{width:8px;height:8px;border-radius:50%;background:#2bea8c;box-shadow:0 0 0 0 rgba(43,234,140,.6);animation:pulse 1.8s infinite}
+.dot{width:8px;height:8px;border-radius:50%;background:#2bea8c;box-shadow:0 0 0 0 rgba(43,234,140,.6);animation:pulse 1.8s infinite;flex:none}
 @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(43,234,140,0)}100%{box-shadow:0 0 0 0 rgba(43,234,140,0)}}
 .cross-led{width:96px;height:96px;filter:drop-shadow(0 0 10px rgba(43,234,140,.85)) drop-shadow(0 0 26px rgba(43,234,140,.45));flex:none}
 .cross-led svg{width:100%;height:100%;-webkit-mask:radial-gradient(circle,#000 1.7px,transparent 2.1px) 0 0/6px 6px;mask:radial-gradient(circle,#000 1.7px,transparent 2.1px) 0 0/6px 6px}
 .sign h2{font-family:var(--display);font-size:1.55rem;line-height:1.15;margin:0 0 2px}
+html[lang="ar"] .sign h2{line-height:1.4;margin-bottom:22px}
 .sign .ar{color:#9ccfb4;font-size:1.05rem;text-align:left;margin:0 0 22px}
 .days{display:grid;gap:10px;margin:0;padding:0;list-style:none}
 .day{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px 14px}
 .cal{text-align:center;border-radius:10px;background:#0f2a1d;padding:6px 0;line-height:1.1}
 .cal small{display:block;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#7ff5b9}
-.cal b{font-family:var(--display);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.cal b{font-family:"Sora",system-ui,sans-serif;font-size:1.5rem;font-variant-numeric:tabular-nums}
 .day strong{display:block;font-size:1.05rem}
 .day span{color:#a9c7b8;font-size:.9rem}
 .after{display:none}
@@ -83,18 +92,18 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .sec-head h2{font-family:var(--display);font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
 .sec-head p{margin:0;color:var(--muted);max-width:42ch}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-.svc{padding:28px 24px 8px 0;border-right:1px solid var(--line);min-width:0}
-.svc + .svc{padding-left:24px}
-.svc:last-child{border-right:0}
+.svc{padding-block:28px 8px;padding-inline:0 24px;border-inline-end:1px solid var(--line);min-width:0}
+.svc + .svc{padding-inline-start:24px}
+.svc:last-child{border-inline-end:0}
 .ico{width:46px;height:46px;border-radius:12px;background:var(--tint);color:var(--green);display:grid;place-items:center;margin-bottom:16px}
 .ico svg{width:24px;height:24px}
 .svc h3{font-family:var(--display);font-size:1.08rem;margin:0 0 6px}
 .svc p{margin:0;color:var(--muted);font-size:.96rem}
-@media (max-width:760px){.grid{grid-template-columns:1fr}.svc,.svc + .svc{border-right:0;padding:22px 0;border-bottom:1px solid var(--line)}.svc:last-child{border-bottom:0}}
+@media (max-width:760px){.grid{grid-template-columns:1fr}.svc,.svc + .svc{border-inline-end:0;padding:22px 0;border-bottom:1px solid var(--line)}.svc:last-child{border-bottom:0}}
 .contact{padding:72px 0}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:20px;background:var(--surface);overflow:hidden}
 .cblock{padding:28px;min-width:0}
-.cblock:nth-child(odd){border-right:1px solid var(--line)}
+.cblock:nth-child(odd){border-inline-end:1px solid var(--line)}
 .cblock:nth-child(-n+2){border-bottom:1px solid var(--line)}
 .cblock:last-child{background:var(--tint)}
 .hours{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0}
@@ -103,11 +112,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .label{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin:0 0 10px}
 .cblock p{margin:0}
 .cblock .ar{text-align:left;color:var(--muted);margin-top:6px}
-.phone{font-family:var(--display);font-size:clamp(1.6rem,3vw,2rem);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.01em;color:var(--ink);text-decoration:none;display:inline-block;margin-bottom:6px}
+.phone{font-family:"Sora",system-ui,sans-serif;font-size:clamp(1.6rem,3vw,2rem);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.01em;color:var(--ink);text-decoration:none;display:inline-block;margin-bottom:6px}
 .note{color:var(--muted);font-size:.94rem;margin-top:8px!important}
 .cblock .btn{margin-top:16px}
 .plus{font-variant-numeric:tabular-nums;font-weight:700}
-@media (max-width:860px){.contact-grid{grid-template-columns:1fr}.cblock,.cblock:nth-child(odd){border-right:0;border-bottom:1px solid var(--line)}.cblock:last-child{border-bottom:0}}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}.cblock,.cblock:nth-child(odd){border-inline-end:0;border-bottom:1px solid var(--line)}.cblock:last-child{border-bottom:0}}
+.map{margin-top:20px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--tint)}
+.map iframe{display:block;width:100%;height:400px;border:0}
+@media (max-width:600px){.map iframe{height:320px}}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.9rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
 </style>
@@ -115,42 +127,43 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#accueil" aria-label="Pharmacie Santé Al Wifaq, accueil">
+    <a class="brand" href="#accueil">
       <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M11 1h8v10h10v8H19v10h-8V19H1v-8h10z" fill="var(--green)"/></svg>
-      <span><small>Pharmacie</small>Santé Al Wifaq</span>
+      <span><small data-i18n="brand_small">Pharmacie</small><span data-i18n="brand_name">Santé Al Wifaq</span></span>
     </a>
     <nav class="nav" aria-label="Sections">
-      <a href="#garde">Garde</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Nous trouver</a>
+      <a href="#garde" data-i18n="nav_garde">Garde</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#contact" data-i18n="nav_contact">Nous trouver</a>
     </nav>
+    <button class="lang" id="lang-btn" type="button" lang="ar" aria-label="عرض الموقع بالعربية">عربي</button>
     <a class="call" href="tel:+212537645554">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
-      <span class="num">05 37 64 55 54</span><span class="sr">Appeler</span>
+      <span class="num" dir="ltr">05 37 64 55 54</span><span class="sr" data-i18n="call_sr">Appeler</span>
     </a>
   </div>
 </header>
 <section class="hero" id="accueil">
   <div class="wrap">
     <div>
-      <p class="eyebrow">Pharmacie d'officine · Témara</p>
-      <h1>Pharmacie Santé <em>Al Wifaq</em></h1>
-      <p class="ar ar-line" lang="ar">صيدليتكم بحي الوفاق، تمارة</p>
-      <p class="lead">Médicaments, conseil et produits de santé, au cœur du quartier Wifak.</p>
+      <p class="eyebrow" data-i18n="eyebrow">Pharmacie d'officine · Témara</p>
+      <h1 data-i18n="h1">Pharmacie Santé <em>Al Wifaq</em></h1>
+      <p class="ar ar-line only-fr" lang="ar">صيدليتكم بحي الوفاق، تمارة</p>
+      <p class="lead" data-i18n="lead">Médicaments, conseil et produits de santé, au cœur du quartier Wifak.</p>
       <div class="ctas">
         <a class="btn primary" href="tel:+212537645554">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
-          Appeler la pharmacie
+          <span data-i18n="cta_call">Appeler la pharmacie</span>
         </a>
         <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Pharmacie+Sant%C3%A9+Al+Wifaq+T%C3%A9mara" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
-          Itinéraire
+          <span data-i18n="cta_route">Itinéraire</span>
         </a>
       </div>
       <ul class="facts">
-        <li><span class="star" aria-hidden="true">★</span><span><b>4,2/5</b> · 51 avis Google</span></li>
+        <li><span class="star" aria-hidden="true">★</span><span data-i18n="fact_rating"><b>4,2/5</b> · 51 avis Google</span></li>
         <li><span class="open-dot" id="open-dot" aria-hidden="true"></span><span id="open-now">Ouvert du lundi au samedi</span></li>
-        <li><span>Tél. <b>05 37 64 55 54</b></span></li>
+        <li><span data-i18n="fact_tel">Tél. <b>05 37 64 55 54</b></span></li>
       </ul>
     </div>
     <aside class="sign" id="garde" aria-labelledby="garde-t">
@@ -160,43 +173,43 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
           <svg viewBox="0 0 96 96"><path d="M34 2h28v32h32v28H62v32H34V62H2V34h32z" fill="#2bea8c"/></svg>
         </div>
       </div>
-      <h2 id="garde-t">Pharmacie de garde</h2>
-      <p class="ar" lang="ar">صيدلية الحراسة</p>
+      <h2 id="garde-t" data-i18n="garde_title">Pharmacie de garde</h2>
+      <p class="ar only-fr" lang="ar">صيدلية الحراسة</p>
       <ul class="days">
         <li class="day">
-          <div class="cal"><small>Sam</small><b>19</b></div>
-          <div><strong>Ouverte 24h/24</strong><span>Samedi 19 décembre</span></div>
+          <div class="cal"><small data-i18n="d1_small">Sam</small><b>19</b></div>
+          <div><strong data-i18n="d1_strong">Ouverte 24h/24</strong><span data-i18n="d1_span">Samedi 19 décembre</span></div>
         </li>
         <li class="day">
-          <div class="cal"><small>Dim</small><b>20</b></div>
-          <div><strong>Ouverte jusqu'à minuit</strong><span>Dimanche 20 décembre</span></div>
+          <div class="cal"><small data-i18n="d2_small">Dim</small><b>20</b></div>
+          <div><strong data-i18n="d2_strong">Ouverte jusqu'à minuit</strong><span data-i18n="d2_span">Dimanche 20 décembre</span></div>
         </li>
       </ul>
-      <p class="after">Pour connaître nos prochaines gardes, appelez-nous au 05 37 64 55 54.</p>
+      <p class="after" data-i18n="after">Pour connaître nos prochaines gardes, appelez-nous au 05 37 64 55 54.</p>
     </aside>
   </div>
 </section>
 <section class="services" id="services">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Nos services</h2>
-      <p>Une équipe à l'écoute pour vos traitements et les petits soucis de santé du quotidien.</p>
+      <h2 data-i18n="svc_title">Nos services</h2>
+      <p data-i18n="svc_sub">Une équipe à l'écoute pour vos traitements et les petits soucis de santé du quotidien.</p>
     </div>
     <div class="grid">
       <article class="svc">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"/><path d="M15 3v3h3M9 11h6M9 15h6M9 19h3"/></svg></div>
-        <h3>Ordonnances</h3>
-        <p>Délivrance de vos médicaments prescrits, avec les explications sur la posologie et la durée du traitement.</p>
+        <h3 data-i18n="s1_t">Ordonnances</h3>
+        <p data-i18n="s1_p">Délivrance de vos médicaments prescrits, avec les explications sur la posologie et la durée du traitement.</p>
       </article>
       <article class="svc">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M9 10.5h6M12 7.5v6"/></svg></div>
-        <h3>Conseil pharmaceutique</h3>
-        <p>Une question sur un traitement ou un effet indésirable ? Le pharmacien vous répond sur place.</p>
+        <h3 data-i18n="s2_t">Conseil pharmaceutique</h3>
+        <p data-i18n="s2_p">Une question sur un traitement ou un effet indésirable ? Le pharmacien vous répond sur place.</p>
       </article>
       <article class="svc">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-40 12 12)"/><path d="M9.3 8.8l5.4 6.4"/></svg></div>
-        <h3>Sans ordonnance</h3>
-        <p>Rhume, douleurs, digestion : des conseils adaptés et les produits qu'il vous faut.</p>
+        <h3 data-i18n="s3_t">Sans ordonnance</h3>
+        <p data-i18n="s3_p">Rhume, douleurs, digestion : des conseils adaptés et les produits qu'il vous faut.</p>
       </article>
     </div>
   </div>
@@ -204,76 +217,136 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Nous trouver</h2>
-      <p>Dans le quartier Wifak, à Témara.</p>
+      <h2 data-i18n="ct_title">Nous trouver</h2>
+      <p data-i18n="ct_sub">Dans le quartier Wifak, à Témara.</p>
     </div>
     <div class="contact-grid">
       <div class="cblock">
-        <p class="label">Adresse</p>
-        <p>N° 1197, lot Wifak 1<br>Témara, Maroc</p>
-        <p class="ar" lang="ar">رقم 1197، تجزئة الوفاق 1، تمارة</p>
+        <p class="label" data-i18n="l_addr">Adresse</p>
+        <p data-i18n="addr">N° 1197, lot Wifak 1<br>Témara, Maroc</p>
+        <p class="ar only-fr" lang="ar">رقم 1197، تجزئة الوفاق 1، تمارة</p>
       </div>
       <div class="cblock">
-        <p class="label">Téléphone</p>
-        <a class="phone" href="tel:+212537645554">05 37 64 55 54</a>
+        <p class="label" data-i18n="l_tel">Téléphone</p>
+        <a class="phone" href="tel:+212537645554" dir="ltr">05 37 64 55 54</a>
       </div>
       <div class="cblock">
-        <p class="label">Horaires habituels</p>
+        <p class="label" data-i18n="l_hours">Horaires habituels</p>
         <dl class="hours">
-          <dt>Lundi – vendredi</dt><dd>9h00 – 12h30<br>15h00 – 19h30</dd>
-          <dt>Samedi</dt><dd>9h00 – 13h00</dd>
-          <dt>Dimanche</dt><dd>Fermé</dd>
+          <dt data-i18n="h_wk">Lundi – vendredi</dt><dd data-i18n="h_wk_v">9h00 – 12h30<br>15h00 – 19h30</dd>
+          <dt data-i18n="h_sat">Samedi</dt><dd data-i18n="h_sat_v">9h00 – 13h00</dd>
+          <dt data-i18n="h_sun">Dimanche</dt><dd data-i18n="h_sun_v">Fermé</dd>
         </dl>
-        <p class="note">Les jours de garde, la pharmacie reste ouverte selon le planning de garde.</p>
+        <p class="note" data-i18n="h_note">Les jours de garde, la pharmacie reste ouverte selon le planning de garde.</p>
       </div>
       <div class="cblock">
-        <p class="label">Itinéraire</p>
-        <p>Code Plus Google : <span class="plus">W3C7+68 Témara</span></p>
-        <a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=Pharmacie+Sant%C3%A9+Al+Wifaq+T%C3%A9mara" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>
+        <p class="label" data-i18n="l_route">Itinéraire</p>
+        <p data-i18n="plus">Code Plus Google : <span class="plus">W3C7+68 Témara</span></p>
+        <a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=Pharmacie+Sant%C3%A9+Al+Wifaq+T%C3%A9mara" target="_blank" rel="noopener"><span data-i18n="btn_maps">Ouvrir dans Google Maps</span></a>
       </div>
+    </div>
+    <div class="map">
+      <iframe id="map" title="Carte : Pharmacie Santé Al Wifaq à Témara" src="https://maps.google.com/maps?q=Pharmacie%20Sante%20Al%20Wifaq%2C%20T%C3%A9mara&amp;ll=33.9205516,-6.936745&amp;z=17&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     </div>
   </div>
 </section>
 <footer>
   <div class="wrap">
-    <span>© 2026 Pharmacie Santé Al Wifaq · N° 1197, lot Wifak 1, Témara</span>
-    <span>Lun–ven 9h00–12h30 et 15h00–19h30 · Sam 9h00–13h00 · Tél. 05 37 64 55 54</span>
+    <span data-i18n="foot1">© 2026 Pharmacie Santé Al Wifaq · N° 1197, lot Wifak 1, Témara</span>
+    <span data-i18n="foot2">Lun–ven 9h00–12h30 et 15h00–19h30 · Sam 9h00–13h00 · Tél. 05 37 64 55 54</span>
   </div>
 </footer>
 <script>
 (function(){
-  var status=document.getElementById('garde-status'),sign=document.getElementById('garde');
-  var today;
-  try{today=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Casablanca',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}catch(e){return;}
-  if(today==='2026-12-19'){status.textContent='De garde maintenant · 24h/24';}
-  else if(today==='2026-12-20'){status.textContent="De garde aujourd'hui jusqu'à minuit";}
-  else if(today>'2026-12-20'){sign.setAttribute('data-over','');status.textContent='Pharmacie de quartier';}
-  var out=document.getElementById('open-now'),dot=document.getElementById('open-dot');
-  var gardeDays={'2026-12-19':1,'2026-12-20':1};
-  if(gardeDays[today]){out.innerHTML='<b>Ouvert maintenant</b> · pharmacie de garde';return;}
-  var p={};
-  try{new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Casablanca',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value;});}catch(e){return;}
-  var idx={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday];
-  if(idx===undefined)return;
-  var now=parseInt(p.hour,10)*60+parseInt(p.minute,10);
-  var wk=[[540,750],[900,1170]];
-  var plan=[[],wk,wk,wk,wk,wk,[[540,780]]];
-  var names=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
-  function hm(m){var h=Math.floor(m/60),mm=m%60;return h+'h'+(mm<10?'0':'')+mm;}
-  var slots=plan[idx];
-  for(var i=0;i<slots.length;i++){
-    if(now>=slots[i][0]&&now<slots[i][1]){out.innerHTML='<b>Ouvert maintenant</b> · ferme à '+hm(slots[i][1]);return;}
+  var LTR=function(s){return '<span dir="ltr">'+s+'</span>';};
+  var AR={
+    nav_garde:'الحراسة',nav_services:'خدماتنا',nav_contact:'موقعنا',
+    brand_small:'صيدلية',brand_name:'صحة الوفاق',call_sr:'اتصل',
+    eyebrow:'صيدلية · تمارة',
+    h1:'صيدلية <em>صحة الوفاق</em>',
+    lead:'أدوية ونصائح ومنتجات صحية، في قلب حي الوفاق.',
+    cta_call:'اتصل بالصيدلية',cta_route:'الاتجاهات',
+    fact_rating:'<b dir="ltr">4.2/5</b> · 51 تقييمًا على Google',
+    fact_tel:'الهاتف: <b dir="ltr">05 37 64 55 54</b>',
+    garde_title:'صيدلية الحراسة',
+    d1_small:'السبت',d1_strong:'مفتوحة 24/24',d1_span:'السبت 19 دجنبر',
+    d2_small:'الأحد',d2_strong:'مفتوحة حتى منتصف الليل',d2_span:'الأحد 20 دجنبر',
+    after:'لمعرفة أيام الحراسة القادمة، اتصلوا بنا على '+LTR('05 37 64 55 54')+'.',
+    svc_title:'خدماتنا',
+    svc_sub:'فريق في خدمتكم لمتابعة علاجاتكم ومشاكلكم الصحية اليومية.',
+    s1_t:'الوصفات الطبية',s1_p:'صرف الأدوية الموصوفة لكم، مع شرح طريقة الاستعمال ومدة العلاج.',
+    s2_t:'الاستشارة الصيدلانية',s2_p:'لديكم سؤال حول علاج أو أثر جانبي؟ الصيدلي يجيبكم في عين المكان.',
+    s3_t:'بدون وصفة طبية',s3_p:'الزكام، الآلام، مشاكل الهضم: نصائح مناسبة والمنتجات التي تحتاجونها.',
+    ct_title:'موقعنا',ct_sub:'في حي الوفاق، بتمارة.',
+    l_addr:'العنوان',addr:'رقم 1197، تجزئة الوفاق 1<br>تمارة، المغرب',
+    l_tel:'الهاتف',l_hours:'أوقات العمل',
+    h_wk:'من الاثنين إلى الجمعة',h_wk_v:LTR('9:00 – 12:30')+'<br>'+LTR('15:00 – 19:30'),
+    h_sat:'السبت',h_sat_v:LTR('9:00 – 13:00'),
+    h_sun:'الأحد',h_sun_v:'مغلقة',
+    h_note:'في أيام الحراسة، تبقى الصيدلية مفتوحة حسب جدول الحراسة.',
+    l_route:'الاتجاهات',
+    plus:'رمز Plus Code: <span class="plus" dir="ltr">W3C7+68 Témara</span>',
+    btn_maps:'افتح في خرائط Google',
+    foot1:'© 2026 صيدلية صحة الوفاق · رقم 1197، تجزئة الوفاق 1، تمارة',
+    foot2:'الاثنين–الجمعة '+LTR('9:00–12:30')+' و'+LTR('15:00–19:30')+' · السبت '+LTR('9:00–13:00')+' · الهاتف '+LTR('05 37 64 55 54')
+  };
+  var T={
+    fr:{def:'Ouvert du lundi au samedi',gNow:'<b>Ouvert maintenant</b> · pharmacie de garde',open:'<b>Ouvert maintenant</b> · ferme à ',closed:'Fermé · ouvre ',at:' à ',today:"aujourd'hui",tomorrow:'demain',
+        names:['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],g0:'Garde du week-end',g1:'De garde maintenant · 24h/24',g2:"De garde aujourd'hui jusqu'à minuit",gOver:'Pharmacie de quartier',
+        title:document.title,btn:'عربي',btnLang:'ar',btnLabel:'عرض الموقع بالعربية',map:'Carte : Pharmacie Santé Al Wifaq à Témara'},
+    ar:{def:'مفتوحة من الاثنين إلى السبت',gNow:'<b>مفتوحة الآن</b> · صيدلية الحراسة',open:'<b>مفتوحة الآن</b> · تغلق على ',closed:'مغلقة · تفتح ',at:' على ',today:'اليوم',tomorrow:'غدًا',
+        names:['يوم الأحد','يوم الاثنين','يوم الثلاثاء','يوم الأربعاء','يوم الخميس','يوم الجمعة','يوم السبت'],g0:'حراسة نهاية الأسبوع',g1:'في الحراسة الآن · 24/24',g2:'في الحراسة اليوم حتى منتصف الليل',gOver:'صيدلية الحي',
+        title:'صيدلية صحة الوفاق · تمارة',btn:'Français',btnLang:'fr',btnLabel:'Afficher le site en français',map:'خريطة صيدلية صحة الوفاق بتمارة'}
+  };
+  var nodes=document.querySelectorAll('[data-i18n]'),FR={};
+  nodes.forEach(function(el){FR[el.getAttribute('data-i18n')]=el.innerHTML;});
+  var root=document.documentElement,btn=document.getElementById('lang-btn'),map=document.getElementById('map');
+  function mapSrc(l){return 'https://maps.google.com/maps?q=Pharmacie%20Sante%20Al%20Wifaq%2C%20T%C3%A9mara&ll=33.9205516,-6.936745&z=17&hl='+l+'&output=embed';}
+  function casa(){
+    try{
+      var d=new Date();
+      var date=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Casablanca',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
+      var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Casablanca',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).forEach(function(x){p[x.type]=x.value;});
+      var idx={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday];
+      if(idx===undefined)return null;
+      return {date:date,idx:idx,now:parseInt(p.hour,10)*60+parseInt(p.minute,10)};
+    }catch(e){return null;}
   }
-  dot.className='open-dot closed';
-  for(var d=0;d<8;d++){
-    var day=(idx+d)%7,s=plan[day];
-    for(var j=0;j<s.length;j++){
-      if(d===0&&s[j][0]<=now)continue;
-      var when=d===0?"aujourd'hui":d===1?'demain':names[day];
-      out.textContent='Fermé · ouvre '+when+' à '+hm(s[j][0]);
-      return;
+  function hm(m,l){var h=Math.floor(m/60),mm=m%60,z=mm<10?'0':'';return l==='ar'?LTR(h+':'+z+mm):h+'h'+z+mm;}
+  function status(l){
+    var L=T[l],gs=document.getElementById('garde-status'),sign=document.getElementById('garde'),out=document.getElementById('open-now'),dot=document.getElementById('open-dot');
+    gs.textContent=L.g0;out.innerHTML=L.def;dot.className='open-dot';sign.removeAttribute('data-over');
+    var c=casa();if(!c)return;
+    if(c.date==='2026-12-19')gs.textContent=L.g1;
+    else if(c.date==='2026-12-20')gs.textContent=L.g2;
+    else if(c.date>'2026-12-20'){sign.setAttribute('data-over','');gs.textContent=L.gOver;}
+    if(c.date==='2026-12-19'||c.date==='2026-12-20'){out.innerHTML=L.gNow;return;}
+    var wk=[[540,750],[900,1170]],plan=[[],wk,wk,wk,wk,wk,[[540,780]]],s=plan[c.idx];
+    for(var i=0;i<s.length;i++){if(c.now>=s[i][0]&&c.now<s[i][1]){out.innerHTML=L.open+hm(s[i][1],l);return;}}
+    dot.className='open-dot closed';
+    for(var d=0;d<8;d++){
+      var day=(c.idx+d)%7,t=plan[day];
+      for(var j=0;j<t.length;j++){
+        if(d===0&&t[j][0]<=c.now)continue;
+        var when=d===0?L.today:d===1?L.tomorrow:L.names[day];
+        out.innerHTML=L.closed+when+L.at+hm(t[j][0],l);return;
+      }
     }
   }
+  function setLang(l){
+    var L=T[l],dict=l==='ar'?AR:FR;
+    root.lang=l;root.dir=l==='ar'?'rtl':'ltr';
+    nodes.forEach(function(el){var k=el.getAttribute('data-i18n');if(dict[k]!=null)el.innerHTML=dict[k];});
+    document.title=L.title;
+    btn.textContent=L.btn;btn.setAttribute('lang',L.btnLang);btn.setAttribute('aria-label',L.btnLabel);
+    map.title=L.map;var src=mapSrc(l);if(map.getAttribute('src')!==src)map.setAttribute('src',src);
+    status(l);
+    try{localStorage.setItem('lang',l);}catch(e){}
+  }
+  btn.addEventListener('click',function(){setLang(root.lang==='ar'?'fr':'ar');});
+  var start='fr';
+  try{start=localStorage.getItem('lang')||((navigator.language||'').toLowerCase().indexOf('ar')===0?'ar':'fr');}catch(e){}
+  setLang(start==='ar'?'ar':'fr');
 })();
 </script>
 </body>
