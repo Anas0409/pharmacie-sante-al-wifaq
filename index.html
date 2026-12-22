@@ -181,6 +181,14 @@ html[lang="ar"] .sign h2{line-height:1.4;margin-bottom:22px}
 @media (max-width:600px){.map iframe{height:320px}}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.9rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+.btn.wa{background:#25D366;border-color:#25D366;color:#06301a}
+.btn.wa svg{fill:currentColor}
+.btn.wa:hover{filter:brightness(.95)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+html[dir="rtl"] .wa-float{right:auto;left:18px}
+.wa-line{display:inline-flex;align-items:center;gap:8px;margin-top:6px;color:var(--green);font-weight:700;text-decoration:none}
+.wa-line svg{width:18px;height:18px;fill:currentColor}
 </style>
 </head>
 <body>
@@ -217,6 +225,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
         <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Pharmacie+Sant%C3%A9+Al+Wifaq+T%C3%A9mara" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
           <span data-i18n="cta_route">Itinéraire</span>
+        </a>
+        <a class="btn wa" href="https://wa.me/212782601106" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.29z"/></svg>
+          <span data-i18n="cta_wa">WhatsApp</span>
         </a>
       </div>
       <ul class="facts">
@@ -287,7 +299,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
       </div>
       <div class="cblock">
         <p class="label" data-i18n="l_tel">Téléphone</p>
-        <a class="phone" href="tel:+212537645554" dir="ltr">05 37 64 55 54</a>
+        <a class="phone" href="tel:+212537645554" dir="ltr">05 37 64 55 54</a><br>
+        <a class="wa-line" href="https://wa.me/212782601106" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.29z"/></svg><span data-i18n="wa_line">WhatsApp : <span dir="ltr">07 82 60 11 06</span></span></a>
       </div>
       <div class="cblock">
         <p class="label" data-i18n="l_hours">Horaires habituels</p>
@@ -315,6 +328,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
     <span data-i18n="foot2">Lun–ven 9h00–12h30 et 15h00–19h30 · Sam 9h00–13h00 · Tél. 05 37 64 55 54</span>
   </div>
 </footer>
+<a class="wa-float" href="https://wa.me/212782601106" target="_blank" rel="noopener" aria-label="Écrire à la pharmacie sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.17 1.74 2.66 4.21 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.29z"/></svg></a>
 <script>
 (function(){
   var LTR=function(s){return '<span dir="ltr">'+s+'</span>';};
@@ -324,7 +338,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
     eyebrow:'صيدلية · تمارة',
     h1:'صيدلية <em>صحة الوفاق</em>',
     lead:'أدوية ونصائح ومنتجات صحية، في قلب حي الوفاق.',
-    cta_call:'اتصل بالصيدلية',cta_route:'الاتجاهات',
+    cta_call:'اتصل بالصيدلية',cta_route:'الاتجاهات',cta_wa:'واتساب',wa_line:'واتساب: '+LTR('07 82 60 11 06'),
     fact_rating:'<b dir="ltr">4.2/5</b> · 51 تقييمًا على Google',
     fact_tel:'الهاتف: <b dir="ltr">05 37 64 55 54</b>',
     garde_title:'صيدلية الحراسة',
